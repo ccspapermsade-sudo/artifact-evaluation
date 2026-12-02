@@ -17,15 +17,7 @@ from sort import Sort
 # Configuration
 # ============================================================
 root_dir = "/home..."
-#custom_resolution = (2592, 4608)  # (width, height)
 custom_resolution = (1088,1920)
-#custom_resolution = (512,960)
-#custom_resolution = (704,1280)
-#custom_resolution = (896,1600)
-#custom_resolution = (832,1440)
-#custom_resolution = (768,1312)
-#custom_resolution = (640,640)
-# custom_resolution = (2944, 3968)
 
 conf_thres = 0.25
 iou_thres = 0.45
